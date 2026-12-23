@@ -1,0 +1,17 @@
+name = "ncm-orders"
+main = "src/worker.js"
+compatibility_date = "2025-06-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+# Plain settings (not secret). Secrets go in with `npx wrangler secret put NAME`:
+#   NCM_API_TOKEN, GEMINI_API_KEY, APP_PIN, PICKUP_PHONE, PICKUP_ADDRESS
+# (pickup phone/address are personal, so they are secrets rather than vars here)
+[vars]
+NCM_ENV = "production"
+GEMINI_MODEL = "gemini-3.5-flash-lite"
+PICKUP_BRANCH = "LUBHU"
+TICKET_BRANCH = "Tinkune"
+PICKUP_TICKET_MIN = "5"

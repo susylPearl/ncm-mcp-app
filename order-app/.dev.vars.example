@@ -1,0 +1,6 @@
+# Copy to .dev.vars for local testing (npm run dev). Never share .dev.vars.
+NCM_API_TOKEN=paste-your-ncm-token
+GEMINI_API_KEY=paste-your-gemini-key
+APP_PIN=choose-a-pin
+PICKUP_PHONE=98XXXXXXXX
+PICKUP_ADDRESS=your pickup address
